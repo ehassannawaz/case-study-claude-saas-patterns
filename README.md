@@ -119,6 +119,6 @@ Skipping this step to "move faster" is where most Claude SaaS products lose thei
 
 ### About this writeup
 
-I'm Hassan Nawaz, a senior AI-native full-stack engineer. I shipped ScripturePath.ai as a live Claude-powered SaaS in 2026 and use these patterns across other client builds under NDA.
+I'm Hassan Nawaz, a full-stack AI engineer. I shipped ScripturePath.ai as a live Claude-powered SaaS in 2026 and use these patterns across other client builds under NDA.
 
 Contact: [stellaflo.com](https://stellaflo.com) · [linkedin.com/in/ehassannawaz](https://www.linkedin.com/in/ehassannawaz)
